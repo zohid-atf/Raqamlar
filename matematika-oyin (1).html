@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Raqamlar o‘yini — 4-sinf matematika</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#EEF3FF;--card:#fff;--ink:#16204A;--muted:#5C668F;--brand:#3A5BFF;--brand-ink:#fff;--sun:#FFC93C;--sun-ink:#3B2A00;--ok:#13875F;--okbg:#DDF5EB;--bad:#C93036;--badbg:#FDE4E5;--line:#D5DDF5;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12172B;--card:#1C2340;--ink:#EEF1FF;--muted:#9AA3C7;--brand:#6F88FF;--brand-ink:#0C1230;--ok:#4BD6A0;--okbg:#12362B;--bad:#FF8084;--badbg:#3C1A1E;--line:#2C3558;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12172B;--card:#1C2340;--ink:#EEF1FF;--muted:#9AA3C7;--brand:#6F88FF;--brand-ink:#0C1230;--ok:#4BD6A0;--okbg:#12362B;--bad:#FF8084;--badbg:#3C1A1E;--line:#2C3558;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:"Baloo 2","Trebuchet MS",system-ui,sans-serif;font-size:18px;line-height:1.4;min-height:100vh}
+.wrap{max-width:620px;margin:0 auto;padding:14px 16px 40px}
+header{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.logo{font-weight:800;font-size:22px;flex:1;min-width:150px}
+.chip{background:var(--card);border:2px solid var(--line);border-radius:999px;padding:2px 12px;font-weight:700;font-size:16px}
+.chip.sun{background:var(--sun);border-color:var(--sun);color:var(--sun-ink)}
+nav{display:flex;gap:8px;margin-bottom:16px}
+nav button{flex:1;padding:8px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-weight:700;cursor:pointer}
+nav button[aria-current="true"]{background:var(--brand);border-color:var(--brand);color:var(--brand-ink)}
+h1{font-size:30px;line-height:1.15;margin:4px 0 6px}
+h2{font-size:22px;margin:0 0 8px}
+p{margin:0 0 10px;color:var(--muted)}
+.card{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:16px;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.topic{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:14px;border-radius:18px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:inherit;text-align:left;cursor:pointer;min-height:96px}
+.topic:hover{border-color:var(--brand)}
+.topic .ic{font-size:28px;line-height:1}
+.topic b{font-size:19px}
+.topic small{color:var(--muted);font-size:14px}
+.topic.mix{grid-column:1/-1;background:var(--sun);border-color:var(--sun);color:var(--sun-ink)}
+.topic.mix small{color:var(--sun-ink)}
+button:focus-visible,input:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+.btn{display:block;width:100%;padding:12px;border:0;border-radius:14px;background:var(--brand);color:var(--brand-ink);font:inherit;font-weight:800;font-size:19px;cursor:pointer}
+.btn.alt{background:transparent;border:2px solid var(--line);color:var(--ink)}
+input{width:100%;padding:12px;border-radius:14px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;margin-bottom:12px}
+.bar{height:12px;background:var(--line);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--brand);border-radius:99px}
+.q{font-size:clamp(24px,6vw,34px);font-weight:800;line-height:1.25;margin:18px 0}
+.q.word{font-size:21px;font-weight:700}
+.ans{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ans button{padding:16px 8px;border-radius:16px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-weight:800;font-size:24px;cursor:pointer;transition:transform .08s}
+.ans button:active{transform:scale(.97)}
+.ans button.ok{background:var(--okbg);border-color:var(--ok);color:var(--ok)}
+.ans button.bad{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.fb{margin:14px 0;padding:12px;border-radius:14px;font-weight:700}
+.fb.ok{background:var(--okbg);color:var(--ok)}
+.fb.bad{background:var(--badbg);color:var(--bad)}
+.stars{font-size:48px;text-align:center;margin:6px 0}
+.big{font-size:44px;font-weight:800;text-align:center}
+table{width:100%;border-collapse:collapse;font-size:16px}
+td,th{padding:8px 4px;text-align:left;border-bottom:1px solid var(--line)}
+th{color:var(--muted);font-weight:700}
+.mis{padding:8px 0;border-bottom:1px solid var(--line);font-size:16px}
+.mis span{color:var(--bad);font-weight:700}
+.mis em{color:var(--ok);font-style:normal;font-weight:700}
+.small{font-size:14px;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="logo">🧮 Raqamlar o‘yini</div>
+  <span class="chip sun" id="stk">🔥 0</span>
+  <span class="chip" id="xp">⭐ 0 XP</span>
+</header>
+<nav>
+  <button id="nPlay" aria-current="true">O‘yin</button>
+  <button id="nTeach" aria-current="false">O‘qituvchi paneli</button>
+</nav>
+<main id="app"></main>
+</div>
+<script>
+var T={add:{n:"Qo‘shish",i:"➕",d:"Katta sonlarni qo‘shamiz"},sub:{n:"Ayirish",i:"➖",d:"Qoldiqni topamiz"},mul:{n:"Ko‘paytirish",i:"✖️",d:"Ikki xonali son × bir xonali"},div:{n:"Bo‘lish",i:"➗",d:"Qoldiqsiz bo‘lish"},word:{n:"Masalalar",i:"🧩",d:"Hayotiy savollar"}};
+var S=load(),Q=null,view="home";
+function load(){try{var j=JSON.parse(localStorage.getItem("raqam1"));if(j)return j}catch(e){}return{name:"",xp:0,streak:0,last:"",stats:{},bad:[]}}
+function save(){try{localStorage.setItem("raqam1",JSON.stringify(S))}catch(e){}}
+function $(s){return document.querySelector(s)}
+function esc(s){var d=document.createElement("div");d.textContent=s;return d.innerHTML}
+function rnd(a,b){return a+Math.floor(Math.random()*(b-a+1))}
+function pick(a){return a[rnd(0,a.length-1)]}
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=rnd(0,i),t=a[i];a[i]=a[j];a[j]=t}return a}
+function fmt(n){return String(n).replace(/\B(?=(\d{3})+(?!\d))/g," ")}
+function today(d){return new Date(Date.now()-(d||0)*864e5).toISOString().slice(0,10)}
+
+function choices(a){var s={};s[a]=1;var n=1;while(n<4){var d=a+pick([-1,1])*pick([1,2,3,5,10,20,100]);if(d>0&&!s[d]){s[d]=1;n++}}return shuffle(Object.keys(s).map(Number))}
+function make(t){
+  if(t==="mix")t=pick(Object.keys(T));
+  var q,a,w=false,x,y;
+  if(t==="add"){x=rnd(120,5000);y=rnd(120,4000);q=fmt(x)+" + "+fmt(y)+" = ?";a=x+y}
+  else if(t==="sub"){x=rnd(600,9000);y=rnd(100,x-100);q=fmt(x)+" − "+fmt(y)+" = ?";a=x-y}
+  else if(t==="mul"){x=rnd(12,99);y=rnd(2,9);q=x+" × "+y+" = ?";a=x*y}
+  else if(t==="div"){y=rnd(2,9);a=rnd(11,99);x=a*y;q=x+" : "+y+" = ?"}
+  else{w=true;var k=rnd(0,3),nm=pick(["Aziza","Bobur","Madina","Jasur","Dilnoza","Sardor"]);
+    if(k===0){x=rnd(120,900);y=rnd(100,700);a=x+y;q=nm+" "+x+" ta, do‘sti esa "+y+" ta olma terdi. Ular jami nechta olma terdi?"}
+    else if(k===1){x=rnd(300,900);y=rnd(50,x-50);a=x-y;q="Do‘konda "+x+" kg un bor edi. "+y+" kg sotildi. Necha kg un qoldi?"}
+    else if(k===2){x=rnd(12,48);y=rnd(3,9);a=x*y;q="Bitta qutida "+x+" ta qalam bor. "+y+" ta qutida nechta qalam bor?"}
+    else{y=rnd(3,9);a=rnd(6,30);x=a*y;q=x+" ta konfetni "+y+" ta bolaga teng bo‘lib berishdi. Har biriga nechta konfet tegdi?"}}
+  return{t:t,q:q,a:a,w:w,c:choices(a)};
+}
+
+function head(){$("#stk").textContent="🔥 "+S.streak;$("#xp").textContent="⭐ "+S.xp+" XP · "+(Math.floor(S.xp/100)+1)+"-daraja"}
+function nav(v){$("#nPlay").setAttribute("aria-current",v!=="teach");$("#nTeach").setAttribute("aria-current",v==="teach")}
+function go(v){view=v;nav(v);head();
+  if(v==="teach")return teach();
+  if(v==="quiz")return quiz();
+  if(v==="done")return done();
+  home()}
+
+function home(){
+  var A=$("#app");
+  if(!S.name){
+    A.innerHTML='<h1>Salom! Keling, tanishamiz</h1><p>Har kuni 10 daqiqa mashq qiling, ball to‘plang va seriyani uzmang.</p><div class="card"><label for="nm">Ismingiz nima?</label><input id="nm" maxlength="20" autocomplete="off" placeholder="Masalan, Aziza"><button class="btn" id="go">Boshlash</button></div>';
+    $("#go").onclick=function(){var v=$("#nm").value.trim();if(!v){$("#nm").focus();return}S.name=v;save();go("home")};
+    return}
+  var h='<h1>Salom, '+esc(S.name)+'!</h1><p>4-sinf matematikasi. Mavzuni tanlang, 10 ta savolga javob bering.</p><div class="grid">';
+  Object.keys(T).forEach(function(k){var st=S.stats[k],pc=st&&st.t?Math.round(100*st.c/st.t)+"% to‘g‘ri":"Hali boshlanmagan";
+    h+='<button class="topic" data-t="'+k+'"><span class="ic">'+T[k].i+'</span><b>'+T[k].n+'</b><small>'+pc+'</small></button>'});
+  h+='<button class="topic mix" data-t="mix"><span class="ic">🎲</span><b>Aralash</b><small>Hamma mavzudan savollar</small></button></div>';
+  A.innerHTML=h;
+  A.querySelectorAll(".topic").forEach(function(b){b.onclick=function(){start(b.dataset.t)}});
+}
+
+function start(t){var l=[];for(var i=0;i<10;i++)l.push(make(t));Q={t:t,l:l,i:0,ok:0,done:false};go("quiz")}
+function quiz(){
+  var c=Q.l[Q.i],A=$("#app");
+  A.innerHTML='<div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="10" aria-valuenow="'+Q.i+'"><i style="width:'+Q.i*10+'%"></i></div><p class="small" style="margin-top:8px">Savol '+(Q.i+1)+' / 10 · '+T[c.t].n+'</p><div class="q'+(c.w?" word":"")+'">'+esc(c.q)+'</div><div class="ans">'+c.c.map(function(v){return'<button data-v="'+v+'">'+fmt(v)+'</button>'}).join("")+'</div><div id="fb"></div>';
+  A.querySelectorAll(".ans button").forEach(function(b){b.onclick=function(){answer(+b.dataset.v,b)}});
+}
+function answer(v,btn){
+  if(Q.done)return;Q.done=true;
+  var c=Q.l[Q.i],ok=v===c.a,st=S.stats[c.t]||(S.stats[c.t]={c:0,t:0});
+  st.t++;if(ok){st.c++;Q.ok++;S.xp+=10}else{S.bad.unshift({q:c.q,v:v,a:c.a,t:c.t});S.bad=S.bad.slice(0,15)}
+  document.querySelectorAll(".ans button").forEach(function(b){b.disabled=true;if(+b.dataset.v===c.a)b.classList.add("ok")});
+  if(!ok)btn.classList.add("bad");
+  var last=Q.i===9;
+  $("#fb").innerHTML='<div class="fb '+(ok?"ok":"bad")+'">'+(ok?"To‘g‘ri! +10 ball":"Xato. To‘g‘ri javob: "+fmt(c.a))+'</div><button class="btn" id="nx">'+(last?"Natijani ko‘rish":"Keyingi savol")+'</button>';
+  $("#nx").focus();
+  $("#nx").onclick=function(){Q.done=false;if(last)finish();else{Q.i++;go("quiz")}};
+  save();head();
+}
+function finish(){
+  if(Q.ok===10)S.xp+=20;
+  if(S.last!==today()){S.streak=(S.last===today(1))?S.streak+1:1;S.last=today()}
+  save();go("done");
+}
+function done(){
+  var s=Q.ok>=9?3:Q.ok>=6?2:Q.ok>=3?1:0,m=["Yana urinib ko‘ring","Yaxshi boshlanish","Zo‘r natija","Ajoyib! Siz chempionsiz"][s];
+  $("#app").innerHTML='<div class="card"><div class="stars" aria-label="'+s+' yulduz">'+"⭐".repeat(s)+"☆".repeat(3-s)+'</div><div class="big">'+Q.ok+' / 10</div><p style="text-align:center">'+m+(Q.ok===10?" · +20 bonus ball":"")+'</p></div><button class="btn" id="again">Yana o‘ynash</button><div style="height:10px"></div><button class="btn alt" id="hm">Mavzularga qaytish</button>';
+  $("#again").onclick=function(){start(Q.t)};$("#hm").onclick=function(){go("home")};
+}
+
+function teach(){
+  var h='<h1>O‘qituvchi paneli</h1><p>Bu yerda o‘quvchi natijalari va xatolari ko‘rinadi.</p><div class="card"><h2>'+(S.name?esc(S.name):"O‘quvchi")+'</h2><table><tr><th>Mavzu</th><th>Javoblar</th><th>To‘g‘ri</th></tr>';
+  var any=false;
+  Object.keys(T).forEach(function(k){var st=S.stats[k];if(!st||!st.t)return;any=true;var p=Math.round(100*st.c/st.t);
+    h+='<tr><td>'+T[k].n+'</td><td>'+st.t+'</td><td style="min-width:90px"><b>'+p+'%</b><div class="bar" style="height:8px"><i style="width:'+p+'%"></i></div></td></tr>'});
+  h+='</table>';if(!any)h+='<p>Hali natija yo‘q. O‘quvchi birinchi mashqni bajargach, jadval to‘ladi.</p>';
+  h+='</div><div class="card"><h2>So‘nggi xatolar</h2>';
+  if(!S.bad.length)h+='<p>Hozircha xato yo‘q.</p>';
+  S.bad.slice(0,8).forEach(function(b){h+='<div class="mis">'+esc(b.q)+'<br><span>Javob: '+fmt(b.v)+'</span> · <em>To‘g‘ri: '+fmt(b.a)+'</em></div>'});
+  h+='</div><p class="small">Natijalar shu qurilmada saqlanadi. Ko‘p o‘quvchili sinf uchun server qismi keyingi bosqichda qo‘shiladi.</p><button class="btn alt" id="rs">Hamma natijani tozalash</button>';
+  $("#app").innerHTML=h;
+  $("#rs").onclick=function(){if(confirm("Hamma natija o‘chiriladi. Davom etamizmi?")){S={name:"",xp:0,streak:0,last:"",stats:{},bad:[]};save();go("home")}};
+}
+$("#nPlay").onclick=function(){go(Q&&view==="quiz"?"quiz":"home")};
+$("#nTeach").onclick=function(){go("teach")};
+go("home");
+</script>
+</body>
+</html>
